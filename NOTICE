@@ -1,0 +1,17 @@
+RoboSAPIENS — MAPE-K RL Recovery case study
+
+Research by Pavlos Tosidis, Nikolaos Passalis, and Anastasios Tefas.
+
+This work has been supported by the RoboSAPIENS project, funded by the
+European Union's Horizon Europe research and innovation programme under
+grant agreement No. 101133807.
+
+The views and opinions expressed are those of the authors only and do not
+necessarily reflect those of the European Union. Neither the European Union
+nor the granting authority can be held responsible for them.
+
+The software accompanies the IEEE Access article, DOI 10.1109/ACCESS.2026.3743649,
+“MAPE-K Recovery for Multimodal Robotic Navigation Under Sensor Anomalies.”
+
+Original research implementation:
+https://github.com/Pavlos-Tosidis/MAPEK-RL-Recovery
